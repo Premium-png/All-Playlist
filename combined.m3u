@@ -1,21 +1,12 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (4 channels) =====
+#===== Fancode | Sportlink (1 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Saturday, 26 December 2026 at 8:30:36 pm
-
-#EXTINF:-1 tvg-id="4251690" tvg-name="Fortune Vs Blue Star" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251690_53196_FRT_BLS_fc-App.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Fortune Vs Blue Star
-https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4250032" tvg-name="Blackburn Rovers F.c. Vs Birmingham City F.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250032_52993_BLK_BIR_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Blackburn Rovers F.c. Vs Birmingham City F.c.
-https://in-mc-vod.fancode.com/mumbai/4250032_english_hls_b7466131379173_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4249808" tvg-name="Peterborough United Vs Wycombe Wanderers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Peterborough United Vs Wycombe Wanderers
-https://in-mc-vod.fancode.com/mumbai/4249808_english_hls_da46e3f2be75131_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+# Last Checked: Saturday, 26 December 2026 at 10:59:35 pm
 
 #===== Willow | Sportlink (1 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:09:02 PM 26-12-2026
+#LAST_UPDATE:12:32 AM 27-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:1
@@ -23,7 +14,7 @@ https://in-mc-vod.fancode.com/mumbai/4249808_english_hls_da46e3f2be75131_1ta-di_
 
 #===== Prime Video | Sportlink (1 channels) =====
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:09:02 PM 26-12-2026
+#LAST_UPDATE:12:32 AM 27-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
