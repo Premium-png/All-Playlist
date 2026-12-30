@@ -8,8 +8,8 @@
 https://in-mc-vod.fancode.com/mumbai/4250034_english_hls_b2f8fdeaca98600_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #===== SonyLIV | Sportlink (1 channels) =====
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031486/1798284293776871_SuperSmash_Womens_Northern_Brave_vs_Central_Hinds_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Northern Brave vs Central Hinds - 30 Dec 2026  [ENG] - Women's Super Smash 2026/27
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798635194~acl=/*~id=34695706608247971436296070482694~hmac=ed8b2383b58c8121a0a813f52d62ab6db9001689aaac12830b325bc3471a3dc5
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Northern Brave vs Central Stags - 30 Dec 2026  [ENG] - Men's Super Smash 2026/27
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798659432~acl=/*~id=68382740943176925996007870817017~hmac=e75f5ce239ef531ada534557529088aa24ed1ef4ee47dce1cdab6c8274ab4813
 
 #===== Willow | Sportlink (1 channels) =====
 #PLAYLIST:Willow Cricket Event Info
