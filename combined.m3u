@@ -1,8 +1,15 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (1 channels) =====
+#===== Fancode | Sportlink (2 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-# Last Checked: Friday, 1 January 2027 at 1:02:35 am
+#DATE:- Friday, 1 January 2027 at 9:24:32 am
+
+#EXTINF:-1 tvg-id="4249887" tvg-name="Auckland Vs Adelaide United" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249887_53101_AFC_ADL_fc-Web_1792223294713.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Auckland Vs Adelaide United
+https://in-mc-vod.fancode.com/mumbai/4249887_english_hls_9142bd609c4107_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#===== SonyLIV | Sportlink (1 channels) =====
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Day 1 - 1 Jan 2027 [ENG] - United Cup 2027
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798818612~acl=/*~id=65848757120589845071588173899219~hmac=638e53312403d168f1d8f788e5c0793ed0bf4e8da4a76437e809f55018c04c0c
 
 #===== Willow | Sportlink (1 channels) =====
 #PLAYLIST:Willow Cricket Event Info
